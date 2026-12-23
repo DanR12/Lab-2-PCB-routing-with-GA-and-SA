@@ -1,0 +1,25 @@
+pcb:
+  width: 12
+  height: 12
+  num_layers: 2
+
+objective:
+  length_weight: 1.0      # Ваговий коефіцієнт довжини провідників (alpha)
+  via_weight: 3.5         # Ваговий коефіцієнт міжшарових переходів Via (beta)
+  penalty_lambda: 500.0   # Коефіцієнт квадратичного штрафу за перетини/перешкоди (lambda)
+
+ga:
+  pop_size: 80
+  generations: 200
+  crossover_prob: 0.85
+  mutation_prob: 0.18
+  tournament_size: 3
+  elitism_count: 2
+  seed: 42
+
+sa:
+  initial_temp: 400.0
+  min_temp: 0.05
+  cooling_rate: 0.975
+  steps_per_temp: 45
+  seed: 42
